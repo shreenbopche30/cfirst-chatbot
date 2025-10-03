@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "question": {
+            "english": "Hello",
+            "hinglish": "Namaste",
+            "hindi": "नमस्ते"
+        },
+        "answer": {
+            "english": "Hi! How can I assist you?",
+            "hinglish": "Namaste! Main aapki kya madad kar sakta/sakti hu?",
+            "hindi": "नमस्ते! मैं आपकी कैसे सहायता कर सकता हूँ?"
+        }
+    },
+    {
+        "id": 2,
+        "question": {
+            "english": "Yes",
+            "hinglish": "Haan",
+            "hindi": "हाँ"
+        },
+        "answer": {
+            "english": "Please specify your query.",
+            "hinglish": "Kripya apna sawal batayein.",
+            "hindi": "कृपया अपना प्रश्न बताएं।"
+        }
+    },
+    {
+        "id": 3,
+        "question": {
+            "english": "No",
+            "hinglish": "Nahi",
+            "hindi": "नहीं"
+        },
+        "answer": {
+            "english": "Thank you for using this chatbot. Hope the bot was useful to resolve your query.",
+            "hinglish": "Is chatbot ka upyog karne ke liye dhanyawad. Asha hai ki is bot ne aapke sawal ka hal karne mein madad ki hogi.",
+            "hindi": "इस चैटबॉट का उपयोग करने के लिए धन्यवाद। आशा है कि इस बॉट ने आपके प्रश्न को हल करने में मदद की होगी।"
+        }
+    },
+    {
+        "id": 4,
+        "question": {
+            "english": "Hi",
+            "hinglish": "Hi",
+            "hindi": "नमस्ते"
+        },
+        "answer": {
+            "english": "Hello! How can I assist you?",
+            "hinglish": "Hello! Main aapki kya madad kar sakta/sakti hu?",
+            "hindi": "नमस्ते! मैं आपकी कैसे सहायता कर सकता हूँ?"
+        }
+    },
+    {
+        "id": 5,
+        "question": {
+            "english": "What is your name?",
+            "hinglish": "Aapka naam kya hai?",
+            "hindi": "आपका नाम क्या है?"
+        },
+        "answer": {
+            "english": "I am a chatbot assistant.",
+            "hinglish": "Main ek chatbot sahayak hu.",
+            "hindi": "मैं एक चैटबॉट सहायक हूँ।"
+        }
+    },
+    {
+        "id": 6,
+        "question": {
+            "english": "What is AI?",
+            "hinglish": "AI kya hai?",
+            "hindi": "AI क्या है?"
+        },
+        "answer": {
+            "english": "Artificial Intelligence (AI) is the simulation of human intelligence in machines.",
+            "hinglish": "Artificial Intelligence (AI) machineon mein manav buddhi ka anukaran hai.",
+            "hindi": "आर्टिफिशियल इंटेलिजेंस (AI) मशीनों में मानव बुद्धि का अनुकरण है।"
+        }
+    },
+    {
+        "id": 7,
+        "question": {
+            "english": "What is IEPF?",
+            "hinglish": "IEPF kya hai?",
+            "hindi": "IEPF क्या है?"
+        },
+        "answer": {
+            "english": "The Investor Education and Protection Fund (IEPF) is a fund established by the Government of India to protect the interests of investors and increase awareness. It mainly includes dividends, shares, and other amounts that have accumulated due to being unclaimed for seven years.",
+            "hinglish": "Investor Education and Protection Fund (IEPF) Bharat Sarkar dwara niveshakon ke hiton ki raksha aur jagrukta badhane ke liye sthapit ek nidhi hai. Ismein mukhya roop se ve labhansh, shares aur anya rashiyan shamil hoti hain jo saat varshon tak dava na kiye jaane ke karan sanchit ho jaati hain.",
+            "hindi": "Investor Education and Protection Fund (IEPF) भारत सरकार द्वारा निवेशकों के हितों की रक्षा और जागरूकता बढ़ाने के लिए स्थापित एक निधि है। इसमें मुख्य रूप से वे लाभांश, शेयर और अन्य राशियाँ शामिल होती हैं जो सात वर्षों तक दावा न किए जाने के कारण संचित हो जाती हैं।"
+        }
+    },
+    {
+        "id": 8,
+        "question": {
+            "english": "Why should companies transfer shares to IEPF?",
+            "hinglish": "Companies ko shares IEPF mein kyon transfer karne chahiye?",
+            "hindi": "कंपनियों को शेयर IEPF में क्यों ट्रांसफर करने चाहिए?"
+        },
+        "answer": {
+            "english": "Companies are legally bound under Section 124 of the Companies Act, 2013 to transfer shares to IEPF if no claim has been made on them for seven years. This ensures better governance and protects the interests of investors.",
+            "hinglish": "Companies Companies Adhiniyam, 2013 ki Dhara 124 ke antargat kanooni roop se badhya hoti hain ki yadi shares par saat varshon tak koi dava nahi kiya gaya ho to unhein IEPF mein transfer kiya jaye. Isse behtar governance sunishchit hoti hai aur niveshakon ke hit surakshit rehte hain.",
+            "hindi": "कंपनियाँ कंपनियों अधिनियम, 2013 की धारा 124 के अंतर्गत कानूनी रूप से बाध्य होती हैं कि यदि शेयरों पर सात वर्षों तक कोई दावा नहीं किया गया हो तो उन्हें IEPF में ट्रांसफर किया जाए। इससे बेहतर गवर्नेंस सुनिश्चित होती है और निवेशकों के हित सुरक्षित रहते हैं।"
+        }
+    },
+    {
+        "id": 9,
+        "question": {
+            "english": "Who operates the IEPF Authority?",
+            "hinglish": "IEPF Pradhikaran ka sanchalan kaun karta hai?",
+            "hindi": "IEPF प्राधिकरण का संचालन कौन करता है?"
+        },
+        "answer": {
+            "english": "The IEPF Authority is operated by the Ministry of Corporate Affairs, Government of India.",
+            "hinglish": "IEPF Pradhikaran ka sanchalan Bharat Sarkar ke Corporate Karya Mantralaya (Ministry of Corporate Affairs) dwara kiya jata hai.",
+            "hindi": "IEPF प्राधिकरण का संचालन भारत सरकार के कॉर्पोरेट कार्य मंत्रालय (Ministry of Corporate Affairs) द्वारा किया जाता है।"
+        }
+    },
+    {
+        "id": 10,
+        "question": {
+            "english": "Are IEPF shares held by the company?",
+            "hinglish": "Kya IEPF shares company ke paas hote hain?",
+            "hindi": "क्या IEPF शेयर कंपनी के पास होते हैं?"
+        },
+        "answer": {
+            "english": "No, once the shares are transferred to the IEPF, they are not with the company but go into the custody of the IEPF Authority.",
+            "hinglish": "Nahi, ek baar jab shares IEPF ko transfer ho jaate hain to ve company ke paas nahi rehte, balki IEPF Pradhikaran ki custody mein chale jaate hain.",
+            "hindi": "नहीं, एक बार जब शेयर IEPF को ट्रांसफर हो जाते हैं तो वे कंपनी के पास नहीं रहते, बल्कि IEPF प्राधिकरण की कस्टडी में चले जाते हैं।"
+        }
+    }
+]
